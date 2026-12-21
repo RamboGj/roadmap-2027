@@ -63,11 +63,13 @@ UID:2027-01-05-arch-1@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270105T194500
 DURATION:PT75M
-SUMMARY:DDIA cap. 1: sistemas confiáveis\, escaláveis e manuteníveis
+SUMMARY:Sistemas distribuídos: aula 1 do Kleppmann + escalabilidade no Sys
+ tem Design Primer
 CATEGORIES:Arquitetura
-DESCRIPTION:Designing Data-Intensive Applications: https://dataintensive.ne
- t/
-URL:https://dataintensive.net/
+DESCRIPTION:Curso de Sistemas Distribuídos (Kleppmann\, Cambridge): https:
+ //www.cl.cam.ac.uk/teaching/2122/ConcDisSys/\nSystem Design Primer: https:
+ //github.com/donnemartin/system-design-primer
+URL:https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-05-rust-2@roadmap2027
@@ -136,11 +138,10 @@ UID:2027-01-08-top-0@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270108T190000
 DURATION:PT60M
-SUMMARY:Leitura: The Staff Engineer's Path (cap. 1–2)
+SUMMARY:Leitura: guias do StaffEng (o que é Staff e os arquétipos)
 CATEGORIES:Trilha temática
-DESCRIPTION:The Staff Engineer's Path: https://www.oreilly.com/library/view
- /the-staff-engineers/9781098118723/\nStaffEng: https://staffeng.com/
-URL:https://www.oreilly.com/library/view/the-staff-engineers/9781098118723/
+DESCRIPTION:Guias do StaffEng: https://staffeng.com/guides/
+URL:https://staffeng.com/guides/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-08-rev-1@roadmap2027
@@ -210,11 +211,11 @@ UID:2027-01-12-arch-1@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270112T194500
 DURATION:PT75M
-SUMMARY:DDIA cap. 2: modelos de dados e linguagens de consulta (parte 1)
+SUMMARY:Modelos de dados: relacional\, documento e grafo\; SQL vs NoSQL
 CATEGORIES:Arquitetura
-DESCRIPTION:Designing Data-Intensive Applications: https://dataintensive.ne
- t/
-URL:https://dataintensive.net/
+DESCRIPTION:System Design Primer: https://github.com/donnemartin/system-des
+ ign-primer
+URL:https://github.com/donnemartin/system-design-primer
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-12-rust-2@roadmap2027
@@ -355,11 +356,12 @@ UID:2027-01-19-arch-1@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270119T194500
 DURATION:PT75M
-SUMMARY:DDIA cap. 2: modelos de dados (parte 2) + resumo
+SUMMARY:Modelos de dados (parte 2): consultas e modelagem + resumo próprio
 CATEGORIES:Arquitetura
-DESCRIPTION:Designing Data-Intensive Applications: https://dataintensive.ne
- t/
-URL:https://dataintensive.net/
+DESCRIPTION:CMU Database Group (aulas no YouTube): https://www.youtube.com/
+ @CMUDatabaseGroup\nSystem Design Primer: https://github.com/donnemartin/sy
+ stem-design-primer
+URL:https://www.youtube.com/@CMUDatabaseGroup
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-19-rust-2@roadmap2027
@@ -427,11 +429,10 @@ UID:2027-01-22-top-0@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270122T190000
 DURATION:PT60M
-SUMMARY:Leitura: The Staff Engineer's Path (cap. 3–4)
+SUMMARY:Leitura: guias do StaffEng (operar como Staff: foco e patrocínio)
 CATEGORIES:Trilha temática
-DESCRIPTION:The Staff Engineer's Path: https://www.oreilly.com/library/view
- /the-staff-engineers/9781098118723/
-URL:https://www.oreilly.com/library/view/the-staff-engineers/9781098118723/
+DESCRIPTION:Guias do StaffEng: https://staffeng.com/guides/
+URL:https://staffeng.com/guides/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-22-rev-1@roadmap2027
@@ -499,11 +500,11 @@ UID:2027-01-26-arch-1@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270126T194500
 DURATION:PT75M
-SUMMARY:DDIA cap. 3: storage e recuperação\, LSM-tree vs B-tree (parte 1)
+SUMMARY:Storage: páginas\, B-tree e índices (CMU)
 CATEGORIES:Arquitetura
-DESCRIPTION:Designing Data-Intensive Applications: https://dataintensive.ne
- t/
-URL:https://dataintensive.net/
+DESCRIPTION:CMU Database Group (aulas no YouTube): https://www.youtube.com/
+ @CMUDatabaseGroup\nUse The Index\, Luke: https://use-the-index-luke.com/
+URL:https://www.youtube.com/@CMUDatabaseGroup
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-26-rust-2@roadmap2027
@@ -647,11 +648,11 @@ UID:2027-02-02-arch-1@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270202T194500
 DURATION:PT75M
-SUMMARY:DDIA cap. 3: storage e recuperação (parte 2) + resumo
+SUMMARY:Storage: LSM-tree vs B-tree (CMU) + resumo
 CATEGORIES:Arquitetura
-DESCRIPTION:Designing Data-Intensive Applications: https://dataintensive.ne
- t/
-URL:https://dataintensive.net/
+DESCRIPTION:CMU Database Group (aulas no YouTube): https://www.youtube.com/
+ @CMUDatabaseGroup
+URL:https://www.youtube.com/@CMUDatabaseGroup
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-02-rust-2@roadmap2027
@@ -711,8 +712,8 @@ DTSTART:20270204T194500
 DURATION:PT75M
 SUMMARY:Capstone: ADR-001: monólito modular vs microsserviços
 CATEGORIES:Capstone
-DESCRIPTION:ADRs: https://adr.github.io/\nFundamentals of Software Architec
- ture: https://fundamentalsofsoftwarearchitecture.com/
+DESCRIPTION:ADRs: https://adr.github.io/\nMartin Fowler: microsserviços: h
+ ttps://martinfowler.com/microservices/
 URL:https://adr.github.io/
 END:VEVENT
 BEGIN:VEVENT
@@ -720,11 +721,10 @@ UID:2027-02-05-top-0@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270205T190000
 DURATION:PT60M
-SUMMARY:Leitura: The Staff Engineer's Path (cap. 5–6)
+SUMMARY:Leitura: Being Glue (Tanya Reilly) e o trabalho invisível
 CATEGORIES:Trilha temática
-DESCRIPTION:The Staff Engineer's Path: https://www.oreilly.com/library/view
- /the-staff-engineers/9781098118723/
-URL:https://www.oreilly.com/library/view/the-staff-engineers/9781098118723/
+DESCRIPTION:Tanya Reilly: Being Glue: https://noidea.dog/glue
+URL:https://noidea.dog/glue
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-05-rev-1@roadmap2027
@@ -792,11 +792,12 @@ UID:2027-02-09-arch-1@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270209T194500
 DURATION:PT75M
-SUMMARY:DDIA cap. 4: encoding e evolução de schema
+SUMMARY:Encoding e evolução de schema: JSON\, Protobuf e Avro
 CATEGORIES:Arquitetura
-DESCRIPTION:Designing Data-Intensive Applications: https://dataintensive.ne
- t/
-URL:https://dataintensive.net/
+DESCRIPTION:Kleppmann: evolução de schema: https://martin.kleppmann.com/2
+ 012/12/05/schema-evolution-in-avro-protocol-buffers-thrift.html
+URL:https://martin.kleppmann.com/2012/12/05/schema-evolution-in-avro-protoc
+ ol-buffers-thrift.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-09-rust-2@roadmap2027
@@ -854,8 +855,9 @@ DTSTART:20270211T194500
 DURATION:PT75M
 SUMMARY:Capstone: ADR-002: bancos de dados e estratégia multi-tenant
 CATEGORIES:Capstone
-DESCRIPTION:ADRs: https://adr.github.io/\nThe DynamoDB Book: https://www.dy
- namodbbook.com/
+DESCRIPTION:ADRs: https://adr.github.io/\nDynamoDB: boas práticas: https:/
+ /docs.aws.amazon.com/amazondynamodb/latest/developerguide/best-practices.h
+ tml
 URL:https://adr.github.io/
 END:VEVENT
 BEGIN:VEVENT
@@ -936,11 +938,13 @@ UID:2027-02-16-arch-1@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270216T194500
 DURATION:PT75M
-SUMMARY:DDIA cap. 5: replicação (parte 1)
+SUMMARY:Replicação (parte 1): líder único e multi-líder
 CATEGORIES:Arquitetura
-DESCRIPTION:Designing Data-Intensive Applications: https://dataintensive.ne
- t/
-URL:https://dataintensive.net/
+DESCRIPTION:Curso de Sistemas Distribuídos (Kleppmann\, Cambridge): https:
+ //www.cl.cam.ac.uk/teaching/2122/ConcDisSys/\nNotas do curso do Kleppmann 
+ (PDF): https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pd
+ f
+URL:https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-16-rust-2@roadmap2027
@@ -1008,11 +1012,11 @@ UID:2027-02-19-top-0@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270219T190000
 DURATION:PT60M
-SUMMARY:Leitura: The Staff Engineer's Path (cap. 7–8)
+SUMMARY:Leitura: Software Engineering at Google\, cap. 1–3
 CATEGORIES:Trilha temática
-DESCRIPTION:The Staff Engineer's Path: https://www.oreilly.com/library/view
- /the-staff-engineers/9781098118723/
-URL:https://www.oreilly.com/library/view/the-staff-engineers/9781098118723/
+DESCRIPTION:Software Engineering at Google (livro grátis): https://abseil.
+ io/resources/swe-book
+URL:https://abseil.io/resources/swe-book
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-19-rev-1@roadmap2027
@@ -1080,11 +1084,13 @@ UID:2027-02-23-arch-1@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270223T194500
 DURATION:PT75M
-SUMMARY:DDIA cap. 5: replicação (parte 2) + resumo
+SUMMARY:Replicação (parte 2): quorum e leaderless + resumo
 CATEGORIES:Arquitetura
-DESCRIPTION:Designing Data-Intensive Applications: https://dataintensive.ne
- t/
-URL:https://dataintensive.net/
+DESCRIPTION:Curso de Sistemas Distribuídos (Kleppmann\, Cambridge): https:
+ //www.cl.cam.ac.uk/teaching/2122/ConcDisSys/\nNotas do curso do Kleppmann 
+ (PDF): https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pd
+ f
+URL:https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-23-rust-2@roadmap2027
@@ -1229,11 +1235,12 @@ UID:2027-03-02-arch-1@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270302T194500
 DURATION:PT75M
-SUMMARY:DDIA cap. 6: particionamento
+SUMMARY:Particionamento e consistent hashing
 CATEGORIES:Arquitetura
-DESCRIPTION:Designing Data-Intensive Applications: https://dataintensive.ne
- t/
-URL:https://dataintensive.net/
+DESCRIPTION:System Design Primer: https://github.com/donnemartin/system-des
+ ign-primer\nCMU Database Group (aulas no YouTube): https://www.youtube.com
+ /@CMUDatabaseGroup
+URL:https://github.com/donnemartin/system-design-primer
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-02-rust-2@roadmap2027
@@ -1304,11 +1311,11 @@ UID:2027-03-05-top-0@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270305T190000
 DURATION:PT60M
-SUMMARY:Leitura: The Staff Engineer's Path (cap. 9–10)
+SUMMARY:Leitura: Software Engineering at Google\, cap. 7–9
 CATEGORIES:Trilha temática
-DESCRIPTION:The Staff Engineer's Path: https://www.oreilly.com/library/view
- /the-staff-engineers/9781098118723/
-URL:https://www.oreilly.com/library/view/the-staff-engineers/9781098118723/
+DESCRIPTION:Software Engineering at Google (livro grátis): https://abseil.
+ io/resources/swe-book
+URL:https://abseil.io/resources/swe-book
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-05-rev-1@roadmap2027
@@ -1380,7 +1387,8 @@ DURATION:PT75M
 SUMMARY:Padrões: idempotência\, outbox e saga
 CATEGORIES:Arquitetura
 DESCRIPTION:Padrões de microsserviços: https://microservices.io/patterns/
- \nDesigning Data-Intensive Applications: https://dataintensive.net/
+ \nCloud design patterns (Azure): https://learn.microsoft.com/en-us/azure/a
+ rchitecture/patterns/
 URL:https://microservices.io/patterns/
 END:VEVENT
 BEGIN:VEVENT
@@ -1524,10 +1532,10 @@ DURATION:PT75M
 SUMMARY:Fundamentos distribuídos: CAP\, PACELC\, at-least-once vs exactly-
  once
 CATEGORIES:Arquitetura
-DESCRIPTION:Designing Data-Intensive Applications: https://dataintensive.ne
- t/\nSystem Design Primer: https://github.com/donnemartin/system-design-pri
- mer
-URL:https://dataintensive.net/
+DESCRIPTION:Notas do curso do Kleppmann (PDF): https://www.cl.cam.ac.uk/tea
+ ching/2122/ConcDisSys/dist-sys-notes.pdf\nSystem Design Primer: https://gi
+ thub.com/donnemartin/system-design-primer
+URL:https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-16-rust-2@roadmap2027
@@ -1596,7 +1604,8 @@ DTSTART:20270319T190000
 DURATION:PT60M
 SUMMARY:Escrever uma RFC para o seu time (rascunho)
 CATEGORIES:Trilha temática
-DESCRIPTION:ADRs: https://adr.github.io/\nStaffEng: https://staffeng.com/
+DESCRIPTION:ADRs: https://adr.github.io/\nGuias do StaffEng: https://staffe
+ ng.com/guides/
 URL:https://adr.github.io/
 END:VEVENT
 BEGIN:VEVENT
@@ -1808,11 +1817,11 @@ UID:2027-03-30-arch-1@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270330T194500
 DURATION:PT75M
-SUMMARY:Resumo próprio do que foi lido de DDIA no trimestre
+SUMMARY:Resumo próprio do que foi estudado no trimestre
 CATEGORIES:Arquitetura
-DESCRIPTION:Designing Data-Intensive Applications: https://dataintensive.ne
- t/
-URL:https://dataintensive.net/
+DESCRIPTION:Notas do curso do Kleppmann (PDF): https://www.cl.cam.ac.uk/tea
+ ching/2122/ConcDisSys/dist-sys-notes.pdf
+URL:https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-30-rust-2@roadmap2027
@@ -1948,9 +1957,10 @@ DTSTART:20270413T194500
 DURATION:PT75M
 SUMMARY:Design: rate limiter
 CATEGORIES:Arquitetura
-DESCRIPTION:ByteByteGo (Alex Xu): https://bytebytego.com/\nSystem Design Pr
- imer: https://github.com/donnemartin/system-design-primer
-URL:https://bytebytego.com/
+DESCRIPTION:System Design Primer: https://github.com/donnemartin/system-des
+ ign-primer\nByteByteGo system-design-101: https://github.com/ByteByteGoHq/
+ system-design-101
+URL:https://github.com/donnemartin/system-design-primer
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-14-algo-0@roadmap2027
@@ -2082,9 +2092,10 @@ DTSTART:20270420T194500
 DURATION:PT75M
 SUMMARY:Design: consistent hashing e key-value store
 CATEGORIES:Arquitetura
-DESCRIPTION:ByteByteGo (Alex Xu): https://bytebytego.com/\nSystem Design Pr
- imer: https://github.com/donnemartin/system-design-primer
-URL:https://bytebytego.com/
+DESCRIPTION:System Design Primer: https://github.com/donnemartin/system-des
+ ign-primer\nByteByteGo system-design-101: https://github.com/ByteByteGoHq/
+ system-design-101
+URL:https://github.com/donnemartin/system-design-primer
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-21-algo-0@roadmap2027
@@ -2219,8 +2230,10 @@ DTSTART:20270427T194500
 DURATION:PT75M
 SUMMARY:Design: gerador de IDs únicos distribuído
 CATEGORIES:Arquitetura
-DESCRIPTION:ByteByteGo (Alex Xu): https://bytebytego.com/
-URL:https://bytebytego.com/
+DESCRIPTION:System Design Primer: https://github.com/donnemartin/system-des
+ ign-primer\nByteByteGo system-design-101: https://github.com/ByteByteGoHq/
+ system-design-101
+URL:https://github.com/donnemartin/system-design-primer
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-28-algo-0@roadmap2027
@@ -2357,9 +2370,10 @@ DTSTART:20270504T194500
 DURATION:PT75M
 SUMMARY:Design: encurtador de URL
 CATEGORIES:Arquitetura
-DESCRIPTION:ByteByteGo (Alex Xu): https://bytebytego.com/\nSystem Design Pr
- imer: https://github.com/donnemartin/system-design-primer
-URL:https://bytebytego.com/
+DESCRIPTION:System Design Primer: https://github.com/donnemartin/system-des
+ ign-primer\nByteByteGo system-design-101: https://github.com/ByteByteGoHq/
+ system-design-101
+URL:https://github.com/donnemartin/system-design-primer
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-05-algo-0@roadmap2027
@@ -2444,9 +2458,10 @@ DTSTART:20270507T203000
 DURATION:PT60M
 SUMMARY:Mock mensal de system design com um colega (45 min + feedback)
 CATEGORIES:Marcos e provas
-DESCRIPTION:interviewing.io (mocks): https://interviewing.io/\nByteByteGo (
- Alex Xu): https://bytebytego.com/
-URL:https://interviewing.io/
+DESCRIPTION:System Design Primer: https://github.com/donnemartin/system-des
+ ign-primer\nByteByteGo system-design-101: https://github.com/ByteByteGoHq/
+ system-design-101
+URL:https://github.com/donnemartin/system-design-primer
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-07-rust-3@roadmap2027
@@ -2505,8 +2520,10 @@ DTSTART:20270511T194500
 DURATION:PT75M
 SUMMARY:Design: web crawler
 CATEGORIES:Arquitetura
-DESCRIPTION:ByteByteGo (Alex Xu): https://bytebytego.com/
-URL:https://bytebytego.com/
+DESCRIPTION:System Design Primer: https://github.com/donnemartin/system-des
+ ign-primer\nByteByteGo system-design-101: https://github.com/ByteByteGoHq/
+ system-design-101
+URL:https://github.com/donnemartin/system-design-primer
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-12-algo-0@roadmap2027
@@ -2641,8 +2658,10 @@ DTSTART:20270518T194500
 DURATION:PT75M
 SUMMARY:Design: sistema de notificações
 CATEGORIES:Arquitetura
-DESCRIPTION:ByteByteGo (Alex Xu): https://bytebytego.com/
-URL:https://bytebytego.com/
+DESCRIPTION:System Design Primer: https://github.com/donnemartin/system-des
+ ign-primer\nByteByteGo system-design-101: https://github.com/ByteByteGoHq/
+ system-design-101
+URL:https://github.com/donnemartin/system-design-primer
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-19-algo-0@roadmap2027
@@ -2701,8 +2720,11 @@ DTSTART:20270521T190000
 DURATION:PT60M
 SUMMARY:DynamoDB: modelagem single-table
 CATEGORIES:Trilha temática
-DESCRIPTION:The DynamoDB Book: https://www.dynamodbbook.com/
-URL:https://www.dynamodbbook.com/
+DESCRIPTION:DynamoDB: boas práticas: https://docs.aws.amazon.com/amazondyn
+ amodb/latest/developerguide/best-practices.html\nAlex DeBrie: single-table
+ : https://www.alexdebrie.com/posts/dynamodb-single-table/
+URL:https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/best-p
+ ractices.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-21-rev-1@roadmap2027
@@ -2772,9 +2794,10 @@ DTSTART:20270525T194500
 DURATION:PT75M
 SUMMARY:Design: news feed
 CATEGORIES:Arquitetura
-DESCRIPTION:ByteByteGo (Alex Xu): https://bytebytego.com/\nSystem Design Pr
- imer: https://github.com/donnemartin/system-design-primer
-URL:https://bytebytego.com/
+DESCRIPTION:System Design Primer: https://github.com/donnemartin/system-des
+ ign-primer\nByteByteGo system-design-101: https://github.com/ByteByteGoHq/
+ system-design-101
+URL:https://github.com/donnemartin/system-design-primer
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-26-algo-0@roadmap2027
@@ -2824,8 +2847,10 @@ DTSTART:20270527T194500
 DURATION:PT75M
 SUMMARY:Capstone: Multi-tenancy: isolamento e limites por tenant
 CATEGORIES:Capstone
-DESCRIPTION:The DynamoDB Book: https://www.dynamodbbook.com/
-URL:https://www.dynamodbbook.com/
+DESCRIPTION:DynamoDB: boas práticas: https://docs.aws.amazon.com/amazondyn
+ amodb/latest/developerguide/best-practices.html
+URL:https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/best-p
+ ractices.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-28-top-0@roadmap2027
@@ -2905,8 +2930,10 @@ DTSTART:20270601T194500
 DURATION:PT75M
 SUMMARY:Design: chat em tempo real
 CATEGORIES:Arquitetura
-DESCRIPTION:ByteByteGo (Alex Xu): https://bytebytego.com/
-URL:https://bytebytego.com/
+DESCRIPTION:System Design Primer: https://github.com/donnemartin/system-des
+ ign-primer\nByteByteGo system-design-101: https://github.com/ByteByteGoHq/
+ system-design-101
+URL:https://github.com/donnemartin/system-design-primer
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-02-algo-0@roadmap2027
@@ -2986,9 +3013,10 @@ DTSTART:20270604T203000
 DURATION:PT60M
 SUMMARY:Mock mensal de system design com um colega (45 min + feedback)
 CATEGORIES:Marcos e provas
-DESCRIPTION:interviewing.io (mocks): https://interviewing.io/\nByteByteGo (
- Alex Xu): https://bytebytego.com/
-URL:https://interviewing.io/
+DESCRIPTION:System Design Primer: https://github.com/donnemartin/system-des
+ ign-primer\nByteByteGo system-design-101: https://github.com/ByteByteGoHq/
+ system-design-101
+URL:https://github.com/donnemartin/system-design-primer
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-04-rust-3@roadmap2027
@@ -3046,8 +3074,10 @@ DTSTART:20270608T194500
 DURATION:PT75M
 SUMMARY:Design: autocomplete de busca
 CATEGORIES:Arquitetura
-DESCRIPTION:ByteByteGo (Alex Xu): https://bytebytego.com/
-URL:https://bytebytego.com/
+DESCRIPTION:System Design Primer: https://github.com/donnemartin/system-des
+ ign-primer\nByteByteGo system-design-101: https://github.com/ByteByteGoHq/
+ system-design-101
+URL:https://github.com/donnemartin/system-design-primer
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-09-algo-0@roadmap2027
@@ -3174,8 +3204,10 @@ DTSTART:20270615T194500
 DURATION:PT75M
 SUMMARY:Design: YouTube / streaming de vídeo
 CATEGORIES:Arquitetura
-DESCRIPTION:ByteByteGo (Alex Xu): https://bytebytego.com/
-URL:https://bytebytego.com/
+DESCRIPTION:System Design Primer: https://github.com/donnemartin/system-des
+ ign-primer\nByteByteGo system-design-101: https://github.com/ByteByteGoHq/
+ system-design-101
+URL:https://github.com/donnemartin/system-design-primer
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-16-algo-0@roadmap2027
@@ -3287,8 +3319,10 @@ DTSTART:20270622T194500
 DURATION:PT75M
 SUMMARY:Design: Google Drive / sincronização de arquivos
 CATEGORIES:Arquitetura
-DESCRIPTION:ByteByteGo (Alex Xu): https://bytebytego.com/
-URL:https://bytebytego.com/
+DESCRIPTION:System Design Primer: https://github.com/donnemartin/system-des
+ ign-primer\nByteByteGo system-design-101: https://github.com/ByteByteGoHq/
+ system-design-101
+URL:https://github.com/donnemartin/system-design-primer
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-23-algo-0@roadmap2027
@@ -3346,11 +3380,11 @@ UID:2027-06-25-top-0@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270625T190000
 DURATION:PT60M
-SUMMARY:Leitura: Accelerate (parte 1)
+SUMMARY:Leitura: pesquisa DORA\, capacidades e métricas (parte 1)
 CATEGORIES:Trilha temática
-DESCRIPTION:Accelerate: https://itrevolution.com/product/accelerate/\nDORA:
-  https://dora.dev/
-URL:https://itrevolution.com/product/accelerate/
+DESCRIPTION:Pesquisa DORA: https://dora.dev/research/\nDORA: https://dora.d
+ ev/
+URL:https://dora.dev/research/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-25-rev-1@roadmap2027
@@ -3419,11 +3453,13 @@ UID:2027-06-29-arch-1@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270629T194500
 DURATION:PT75M
-SUMMARY:DDIA cap. 7: transações
+SUMMARY:Transações e níveis de isolamento
 CATEGORIES:Arquitetura
-DESCRIPTION:Designing Data-Intensive Applications: https://dataintensive.ne
- t/
-URL:https://dataintensive.net/
+DESCRIPTION:CMU Database Group (aulas no YouTube): https://www.youtube.com/
+ @CMUDatabaseGroup\nJepsen: modelos de consistência: https://jepsen.io/con
+ sistency\nPostgres: MVCC: https://www.postgresql.org/docs/current/mvcc.htm
+ l
+URL:https://www.youtube.com/@CMUDatabaseGroup
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-30-algo-0@roadmap2027
@@ -3481,10 +3517,10 @@ UID:2027-07-02-top-0@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270702T190000
 DURATION:PT60M
-SUMMARY:Checkpoint Q2 + Leitura: Accelerate (parte 2)
+SUMMARY:Checkpoint Q2 + pesquisa DORA (parte 2)
 CATEGORIES:Trilha temática
-DESCRIPTION:Accelerate: https://itrevolution.com/product/accelerate/
-URL:https://itrevolution.com/product/accelerate/
+DESCRIPTION:Pesquisa DORA: https://dora.dev/research/
+URL:https://dora.dev/research/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-02-rev-1@roadmap2027
@@ -3504,9 +3540,10 @@ DTSTART:20270702T203000
 DURATION:PT60M
 SUMMARY:Mock mensal de system design com um colega (45 min + feedback)
 CATEGORIES:Marcos e provas
-DESCRIPTION:interviewing.io (mocks): https://interviewing.io/\nByteByteGo (
- Alex Xu): https://bytebytego.com/
-URL:https://interviewing.io/
+DESCRIPTION:System Design Primer: https://github.com/donnemartin/system-des
+ ign-primer\nByteByteGo system-design-101: https://github.com/ByteByteGoHq/
+ system-design-101
+URL:https://github.com/donnemartin/system-design-primer
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-02-rust-3@roadmap2027
@@ -3564,11 +3601,13 @@ UID:2027-07-06-arch-1@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270706T194500
 DURATION:PT75M
-SUMMARY:DDIA cap. 8: problemas de sistemas distribuídos
+SUMMARY:Problemas de sistemas distribuídos: falhas\, relógios e tempo
 CATEGORIES:Arquitetura
-DESCRIPTION:Designing Data-Intensive Applications: https://dataintensive.ne
- t/
-URL:https://dataintensive.net/
+DESCRIPTION:Curso de Sistemas Distribuídos (Kleppmann\, Cambridge): https:
+ //www.cl.cam.ac.uk/teaching/2122/ConcDisSys/\nNotas do curso do Kleppmann 
+ (PDF): https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pd
+ f
+URL:https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-07-algo-0@roadmap2027
@@ -3696,11 +3735,12 @@ UID:2027-07-13-arch-1@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270713T194500
 DURATION:PT75M
-SUMMARY:DDIA cap. 9: consistência e consenso
+SUMMARY:Consistência e consenso: linearizabilidade e Raft
 CATEGORIES:Arquitetura
-DESCRIPTION:Designing Data-Intensive Applications: https://dataintensive.ne
- t/
-URL:https://dataintensive.net/
+DESCRIPTION:Jepsen: modelos de consistência: https://jepsen.io/consistency
+ \nRaft: https://raft.github.io/\nMIT 6.5840 Distributed Systems: https://p
+ dos.csail.mit.edu/6.824/
+URL:https://jepsen.io/consistency
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-14-algo-0@roadmap2027
@@ -3830,11 +3870,12 @@ UID:2027-07-20-arch-1@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270720T194500
 DURATION:PT75M
-SUMMARY:FoSA: características arquiteturais e fitness functions
+SUMMARY:Características arquiteturais e fitness functions
 CATEGORIES:Arquitetura
-DESCRIPTION:Fundamentals of Software Architecture: https://fundamentalsofso
- ftwarearchitecture.com/
-URL:https://fundamentalsofsoftwarearchitecture.com/
+DESCRIPTION:Software Architecture Monday (Mark Richards): https://www.youtu
+ be.com/@markrichards5014\nMartin Fowler: arquitetura: https://martinfowler
+ .com/architecture/
+URL:https://www.youtube.com/@markrichards5014
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-21-algo-0@roadmap2027
@@ -3966,11 +4007,12 @@ UID:2027-07-27-arch-1@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270727T194500
 DURATION:PT75M
-SUMMARY:FoSA: modularidade\, acoplamento e coesão
+SUMMARY:Modularidade\, acoplamento e coesão
 CATEGORIES:Arquitetura
-DESCRIPTION:Fundamentals of Software Architecture: https://fundamentalsofso
- ftwarearchitecture.com/
-URL:https://fundamentalsofsoftwarearchitecture.com/
+DESCRIPTION:Software Architecture Monday (Mark Richards): https://www.youtu
+ be.com/@markrichards5014\nMartin Fowler: arquitetura: https://martinfowler
+ .com/architecture/
+URL:https://www.youtube.com/@markrichards5014
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-07-28-algo-0@roadmap2027
@@ -4100,11 +4142,13 @@ UID:2027-08-03-arch-1@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270803T194500
 DURATION:PT75M
-SUMMARY:FoSA: estilos em camadas\, pipeline e microkernel
+SUMMARY:Estilos: camadas\, pipeline e microkernel
 CATEGORIES:Arquitetura
-DESCRIPTION:Fundamentals of Software Architecture: https://fundamentalsofso
- ftwarearchitecture.com/
-URL:https://fundamentalsofsoftwarearchitecture.com/
+DESCRIPTION:Estilos de arquitetura (Azure): https://learn.microsoft.com/en-
+ us/azure/architecture/guide/architecture-styles/\nSoftware Architecture Mo
+ nday (Mark Richards): https://www.youtube.com/@markrichards5014
+URL:https://learn.microsoft.com/en-us/azure/architecture/guide/architecture
+ -styles/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-04-algo-0@roadmap2027
@@ -4185,9 +4229,10 @@ DTSTART:20270806T203000
 DURATION:PT60M
 SUMMARY:Mock mensal de system design com um colega (45 min + feedback)
 CATEGORIES:Marcos e provas
-DESCRIPTION:interviewing.io (mocks): https://interviewing.io/\nByteByteGo (
- Alex Xu): https://bytebytego.com/
-URL:https://interviewing.io/
+DESCRIPTION:System Design Primer: https://github.com/donnemartin/system-des
+ ign-primer\nByteByteGo system-design-101: https://github.com/ByteByteGoHq/
+ system-design-101
+URL:https://github.com/donnemartin/system-design-primer
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-06-rust-3@roadmap2027
@@ -4245,11 +4290,13 @@ UID:2027-08-10-arch-1@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270810T194500
 DURATION:PT75M
-SUMMARY:FoSA: service-based\, event-driven e space-based
+SUMMARY:Estilos: service-based\, event-driven e space-based
 CATEGORIES:Arquitetura
-DESCRIPTION:Fundamentals of Software Architecture: https://fundamentalsofso
- ftwarearchitecture.com/
-URL:https://fundamentalsofsoftwarearchitecture.com/
+DESCRIPTION:Estilos de arquitetura (Azure): https://learn.microsoft.com/en-
+ us/azure/architecture/guide/architecture-styles/\nSoftware Architecture Mo
+ nday (Mark Richards): https://www.youtube.com/@markrichards5014
+URL:https://learn.microsoft.com/en-us/azure/architecture/guide/architecture
+ -styles/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-11-algo-0@roadmap2027
@@ -4377,12 +4424,11 @@ UID:2027-08-17-arch-1@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270817T194500
 DURATION:PT75M
-SUMMARY:FoSA: microsserviços\, orquestração vs coreografia
+SUMMARY:Microsserviços: orquestração vs coreografia
 CATEGORIES:Arquitetura
-DESCRIPTION:Fundamentals of Software Architecture: https://fundamentalsofso
- ftwarearchitecture.com/\nPadrões de microsserviços: https://microservice
- s.io/patterns/
-URL:https://fundamentalsofsoftwarearchitecture.com/
+DESCRIPTION:Martin Fowler: microsserviços: https://martinfowler.com/micros
+ ervices/\nPadrões de microsserviços: https://microservices.io/patterns/
+URL:https://martinfowler.com/microservices/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-18-algo-0@roadmap2027
@@ -4440,10 +4486,10 @@ UID:2027-08-20-top-0@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270820T190000
 DURATION:PT60M
-SUMMARY:Leitura: An Elegant Puzzle (organizações)
+SUMMARY:Leitura: Will Larson sobre organizações e tamanho de times
 CATEGORIES:Trilha temática
-DESCRIPTION:An Elegant Puzzle: https://lethain.com/elegant-puzzle/
-URL:https://lethain.com/elegant-puzzle/
+DESCRIPTION:Blog do Will Larson: https://lethain.com/
+URL:https://lethain.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-20-rev-1@roadmap2027
@@ -4511,12 +4557,10 @@ UID:2027-08-24-arch-1@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270824T194500
 DURATION:PT75M
-SUMMARY:FoSA: ADRs\, riscos e diagramação
+SUMMARY:ADRs\, riscos e diagramação
 CATEGORIES:Arquitetura
-DESCRIPTION:Fundamentals of Software Architecture: https://fundamentalsofso
- ftwarearchitecture.com/\nADRs: https://adr.github.io/\nModelo C4: https://
- c4model.com/
-URL:https://fundamentalsofsoftwarearchitecture.com/
+DESCRIPTION:ADRs: https://adr.github.io/\nModelo C4: https://c4model.com/
+URL:https://adr.github.io/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-25-algo-0@roadmap2027
@@ -4573,10 +4617,10 @@ UID:2027-08-27-top-0@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270827T190000
 DURATION:PT60M
-SUMMARY:Leitura: An Elegant Puzzle (ferramentas)
+SUMMARY:Leitura: Will Larson sobre métricas\, sistemas e planejamento
 CATEGORIES:Trilha temática
-DESCRIPTION:An Elegant Puzzle: https://lethain.com/elegant-puzzle/
-URL:https://lethain.com/elegant-puzzle/
+DESCRIPTION:Blog do Will Larson: https://lethain.com/
+URL:https://lethain.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-27-rev-1@roadmap2027
@@ -4647,8 +4691,10 @@ DTSTART:20270831T194500
 DURATION:PT75M
 SUMMARY:Design: proximity service (serviço de localização)
 CATEGORIES:Arquitetura
-DESCRIPTION:ByteByteGo (Alex Xu): https://bytebytego.com/
-URL:https://bytebytego.com/
+DESCRIPTION:System Design Primer: https://github.com/donnemartin/system-des
+ ign-primer\nByteByteGo system-design-101: https://github.com/ByteByteGoHq/
+ system-design-101
+URL:https://github.com/donnemartin/system-design-primer
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-01-algo-0@roadmap2027
@@ -4707,10 +4753,10 @@ UID:2027-09-03-top-0@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270903T190000
 DURATION:PT60M
-SUMMARY:Leitura: An Elegant Puzzle (abordagens)
+SUMMARY:Leitura: Will Larson sobre migrações e estratégia
 CATEGORIES:Trilha temática
-DESCRIPTION:An Elegant Puzzle: https://lethain.com/elegant-puzzle/
-URL:https://lethain.com/elegant-puzzle/
+DESCRIPTION:Blog do Will Larson: https://lethain.com/
+URL:https://lethain.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-03-rev-1@roadmap2027
@@ -4730,9 +4776,10 @@ DTSTART:20270903T203000
 DURATION:PT60M
 SUMMARY:Mock mensal de system design com um colega (45 min + feedback)
 CATEGORIES:Marcos e provas
-DESCRIPTION:interviewing.io (mocks): https://interviewing.io/\nByteByteGo (
- Alex Xu): https://bytebytego.com/
-URL:https://interviewing.io/
+DESCRIPTION:System Design Primer: https://github.com/donnemartin/system-des
+ ign-primer\nByteByteGo system-design-101: https://github.com/ByteByteGoHq/
+ system-design-101
+URL:https://github.com/donnemartin/system-design-primer
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-03-rust-3@roadmap2027
@@ -4791,9 +4838,9 @@ DTSTART:20270907T194500
 DURATION:PT75M
 SUMMARY:Design: fila de mensagens distribuída
 CATEGORIES:Arquitetura
-DESCRIPTION:ByteByteGo (Alex Xu): https://bytebytego.com/\nDocs Kafka: http
- s://kafka.apache.org/documentation/
-URL:https://bytebytego.com/
+DESCRIPTION:Docs Kafka: https://kafka.apache.org/documentation/\nByteByteGo
+  system-design-101: https://github.com/ByteByteGoHq/system-design-101
+URL:https://kafka.apache.org/documentation/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-08-algo-0@roadmap2027
@@ -4851,10 +4898,10 @@ UID:2027-09-10-top-0@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20270910T190000
 DURATION:PT60M
-SUMMARY:Leitura: An Elegant Puzzle (cultura e carreiras)
+SUMMARY:Leitura: Will Larson sobre cultura e carreiras
 CATEGORIES:Trilha temática
-DESCRIPTION:An Elegant Puzzle: https://lethain.com/elegant-puzzle/
-URL:https://lethain.com/elegant-puzzle/
+DESCRIPTION:Blog do Will Larson: https://lethain.com/
+URL:https://lethain.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-10-rev-1@roadmap2027
@@ -4925,8 +4972,10 @@ DTSTART:20270914T194500
 DURATION:PT75M
 SUMMARY:Design: monitoramento de métricas
 CATEGORIES:Arquitetura
-DESCRIPTION:ByteByteGo (Alex Xu): https://bytebytego.com/
-URL:https://bytebytego.com/
+DESCRIPTION:System Design Primer: https://github.com/donnemartin/system-des
+ ign-primer\nByteByteGo system-design-101: https://github.com/ByteByteGoHq/
+ system-design-101
+URL:https://github.com/donnemartin/system-design-primer
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-15-algo-0@roadmap2027
@@ -4986,8 +5035,8 @@ DTSTART:20270917T190000
 DURATION:PT60M
 SUMMARY:Documento de estratégia técnica: rascunho
 CATEGORIES:Trilha temática
-DESCRIPTION:StaffEng: https://staffeng.com/
-URL:https://staffeng.com/
+DESCRIPTION:Guias do StaffEng: https://staffeng.com/guides/
+URL:https://staffeng.com/guides/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-17-rev-1@roadmap2027
@@ -5058,8 +5107,10 @@ DTSTART:20270921T194500
 DURATION:PT75M
 SUMMARY:Design: agregação de cliques de anúncios
 CATEGORIES:Arquitetura
-DESCRIPTION:ByteByteGo (Alex Xu): https://bytebytego.com/
-URL:https://bytebytego.com/
+DESCRIPTION:System Design Primer: https://github.com/donnemartin/system-des
+ ign-primer\nByteByteGo system-design-101: https://github.com/ByteByteGoHq/
+ system-design-101
+URL:https://github.com/donnemartin/system-design-primer
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-22-algo-0@roadmap2027
@@ -5185,9 +5236,9 @@ DTSTART:20270928T194500
 DURATION:PT75M
 SUMMARY:Design: sistema de pagamentos
 CATEGORIES:Arquitetura
-DESCRIPTION:ByteByteGo (Alex Xu): https://bytebytego.com/\nStripe Engineeri
- ng: https://stripe.com/blog/engineering
-URL:https://bytebytego.com/
+DESCRIPTION:Stripe Engineering: https://stripe.com/blog/engineering\nByteBy
+ teGo system-design-101: https://github.com/ByteByteGoHq/system-design-101
+URL:https://stripe.com/blog/engineering
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-29-algo-0@roadmap2027
@@ -5254,9 +5305,10 @@ DTSTART:20271001T203000
 DURATION:PT60M
 SUMMARY:Mock mensal de system design com um colega (45 min + feedback)
 CATEGORIES:Marcos e provas
-DESCRIPTION:interviewing.io (mocks): https://interviewing.io/\nByteByteGo (
- Alex Xu): https://bytebytego.com/
-URL:https://interviewing.io/
+DESCRIPTION:System Design Primer: https://github.com/donnemartin/system-des
+ ign-primer\nByteByteGo system-design-101: https://github.com/ByteByteGoHq/
+ system-design-101
+URL:https://github.com/donnemartin/system-design-primer
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-01-rust-3@roadmap2027
@@ -5313,12 +5365,12 @@ UID:2027-10-12-arch-1@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20271012T194500
 DURATION:PT75M
-SUMMARY:Hard Parts: decompor monólitos (componentes)
+SUMMARY:Decompor monólitos: strangler fig e componentes
 CATEGORIES:Arquitetura
-DESCRIPTION:Software Architecture: The Hard Parts: https://www.oreilly.com/
- library/view/software-architecture-the/9781492086888/
-URL:https://www.oreilly.com/library/view/software-architecture-the/97814920
- 86888/
+DESCRIPTION:Martin Fowler: microsserviços: https://martinfowler.com/micros
+ ervices/\nCloud design patterns (Azure): https://learn.microsoft.com/en-us
+ /azure/architecture/patterns/
+URL:https://martinfowler.com/microservices/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-13-algo-0@roadmap2027
@@ -5424,12 +5476,11 @@ UID:2027-10-19-arch-1@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20271019T194500
 DURATION:PT75M
-SUMMARY:Hard Parts: decompor dados operacionais
+SUMMARY:Decompor dados operacionais: database per service
 CATEGORIES:Arquitetura
-DESCRIPTION:Software Architecture: The Hard Parts: https://www.oreilly.com/
- library/view/software-architecture-the/9781492086888/
-URL:https://www.oreilly.com/library/view/software-architecture-the/97814920
- 86888/
+DESCRIPTION:Padrões de microsserviços: https://microservices.io/patterns/
+ \nMartin Fowler: microsserviços: https://martinfowler.com/microservices/
+URL:https://microservices.io/patterns/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-20-algo-0@roadmap2027
@@ -5535,12 +5586,12 @@ UID:2027-10-26-arch-1@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20271026T194500
 DURATION:PT75M
-SUMMARY:Hard Parts: granularidade de serviços
+SUMMARY:Granularidade de serviços: quando dividir e quando juntar
 CATEGORIES:Arquitetura
-DESCRIPTION:Software Architecture: The Hard Parts: https://www.oreilly.com/
- library/view/software-architecture-the/9781492086888/
-URL:https://www.oreilly.com/library/view/software-architecture-the/97814920
- 86888/
+DESCRIPTION:Software Architecture Monday (Mark Richards): https://www.youtu
+ be.com/@markrichards5014\nMartin Fowler: microsserviços: https://martinfo
+ wler.com/microservices/
+URL:https://www.youtube.com/@markrichards5014
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-27-algo-0@roadmap2027
@@ -5644,12 +5695,12 @@ UID:2027-11-02-arch-1@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20271102T194500
 DURATION:PT75M
-SUMMARY:Hard Parts: reuso de código e contratos
+SUMMARY:Reuso de código e contratos entre serviços
 CATEGORIES:Arquitetura
-DESCRIPTION:Software Architecture: The Hard Parts: https://www.oreilly.com/
- library/view/software-architecture-the/9781492086888/
-URL:https://www.oreilly.com/library/view/software-architecture-the/97814920
- 86888/
+DESCRIPTION:Software Architecture Monday (Mark Richards): https://www.youtu
+ be.com/@markrichards5014\nPadrões de microsserviços: https://microservic
+ es.io/patterns/
+URL:https://www.youtube.com/@markrichards5014
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-03-algo-0@roadmap2027
@@ -5725,9 +5776,10 @@ DTSTART:20271105T203000
 DURATION:PT60M
 SUMMARY:Mock mensal de system design com um colega (45 min + feedback)
 CATEGORIES:Marcos e provas
-DESCRIPTION:interviewing.io (mocks): https://interviewing.io/\nByteByteGo (
- Alex Xu): https://bytebytego.com/
-URL:https://interviewing.io/
+DESCRIPTION:System Design Primer: https://github.com/donnemartin/system-des
+ ign-primer\nByteByteGo system-design-101: https://github.com/ByteByteGoHq/
+ system-design-101
+URL:https://github.com/donnemartin/system-design-primer
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-08-algo-0@roadmap2027
@@ -5767,13 +5819,12 @@ UID:2027-11-09-arch-1@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20271109T194500
 DURATION:PT75M
-SUMMARY:Hard Parts: workflows distribuídos e sagas transacionais
+SUMMARY:Workflows distribuídos e sagas
 CATEGORIES:Arquitetura
-DESCRIPTION:Software Architecture: The Hard Parts: https://www.oreilly.com/
- library/view/software-architecture-the/9781492086888/\nPadrões de micross
- erviços: https://microservices.io/patterns/
-URL:https://www.oreilly.com/library/view/software-architecture-the/97814920
- 86888/
+DESCRIPTION:Padrões de microsserviços: https://microservices.io/patterns/
+ \nCloud design patterns (Azure): https://learn.microsoft.com/en-us/azure/a
+ rchitecture/patterns/
+URL:https://microservices.io/patterns/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-10-algo-0@roadmap2027
@@ -5880,8 +5931,10 @@ DTSTART:20271116T194500
 DURATION:PT75M
 SUMMARY:Design: reserva de hotel
 CATEGORIES:Arquitetura
-DESCRIPTION:ByteByteGo (Alex Xu): https://bytebytego.com/
-URL:https://bytebytego.com/
+DESCRIPTION:System Design Primer: https://github.com/donnemartin/system-des
+ ign-primer\nByteByteGo system-design-101: https://github.com/ByteByteGoHq/
+ system-design-101
+URL:https://github.com/donnemartin/system-design-primer
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-17-algo-0@roadmap2027
@@ -5932,9 +5985,10 @@ DTSTART:20271119T190000
 DURATION:PT60M
 SUMMARY:SOC 2\, ISO 27001 e LGPD: impacto na arquitetura
 CATEGORIES:Trilha temática
-DESCRIPTION:ISO 27001: https://www.iso.org/standard/27001\nANPD / LGPD: htt
- ps://www.gov.br/anpd/pt-br
-URL:https://www.iso.org/standard/27001
+DESCRIPTION:AWS: ISO 27001: https://aws.amazon.com/compliance/iso-27001-faq
+ s/\nAWS: SOC: https://aws.amazon.com/compliance/soc-faqs/\nANPD / LGPD: ht
+ tps://www.gov.br/anpd/pt-br
+URL:https://aws.amazon.com/compliance/iso-27001-faqs/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-19-rev-1@roadmap2027
@@ -5986,8 +6040,9 @@ DTSTART:20271123T194500
 DURATION:PT75M
 SUMMARY:Design: carteira digital
 CATEGORIES:Arquitetura
-DESCRIPTION:ByteByteGo (Alex Xu): https://bytebytego.com/
-URL:https://bytebytego.com/
+DESCRIPTION:Stripe Engineering: https://stripe.com/blog/engineering\nByteBy
+ teGo system-design-101: https://github.com/ByteByteGoHq/system-design-101
+URL:https://stripe.com/blog/engineering
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-24-algo-0@roadmap2027
@@ -6037,11 +6092,12 @@ UID:2027-11-26-top-0@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20271126T190000
 DURATION:PT60M
-SUMMARY:Leitura: The Manager's Path (Tech Lead e gestão de gestores)
+SUMMARY:Leitura: Software Engineering at Google\, cap. 5–6 (liderar times
+  e em escala)
 CATEGORIES:Trilha temática
-DESCRIPTION:The Manager's Path: https://www.oreilly.com/library/view/the-ma
- nagers-path/9781491973882/
-URL:https://www.oreilly.com/library/view/the-managers-path/9781491973882/
+DESCRIPTION:Software Engineering at Google (livro grátis): https://abseil.
+ io/resources/swe-book
+URL:https://abseil.io/resources/swe-book
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-11-26-rev-1@roadmap2027
@@ -6094,8 +6150,10 @@ DTSTART:20271130T194500
 DURATION:PT75M
 SUMMARY:Design: bolsa de valores (exchange)
 CATEGORIES:Arquitetura
-DESCRIPTION:ByteByteGo (Alex Xu): https://bytebytego.com/
-URL:https://bytebytego.com/
+DESCRIPTION:System Design Primer: https://github.com/donnemartin/system-des
+ ign-primer\nByteByteGo system-design-101: https://github.com/ByteByteGoHq/
+ system-design-101
+URL:https://github.com/donnemartin/system-design-primer
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-01-algo-0@roadmap2027
@@ -6147,11 +6205,10 @@ UID:2027-12-03-top-0@roadmap2027
 DTSTAMP:20261221T120000Z
 DTSTART:20271203T190000
 DURATION:PT60M
-SUMMARY:Leitura: The Manager's Path (Head/VP e CTO)
+SUMMARY:Leitura: Will Larson sobre liderança executiva (VP e CTO)
 CATEGORIES:Trilha temática
-DESCRIPTION:The Manager's Path: https://www.oreilly.com/library/view/the-ma
- nagers-path/9781491973882/
-URL:https://www.oreilly.com/library/view/the-managers-path/9781491973882/
+DESCRIPTION:Blog do Will Larson: https://lethain.com/
+URL:https://lethain.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-03-rev-1@roadmap2027
@@ -6171,9 +6228,10 @@ DTSTART:20271203T203000
 DURATION:PT60M
 SUMMARY:Mock mensal de system design com um colega (45 min + feedback)
 CATEGORIES:Marcos e provas
-DESCRIPTION:interviewing.io (mocks): https://interviewing.io/\nByteByteGo (
- Alex Xu): https://bytebytego.com/
-URL:https://interviewing.io/
+DESCRIPTION:System Design Primer: https://github.com/donnemartin/system-des
+ ign-primer\nByteByteGo system-design-101: https://github.com/ByteByteGoHq/
+ system-design-101
+URL:https://github.com/donnemartin/system-design-primer
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-06-algo-0@roadmap2027
@@ -6271,8 +6329,8 @@ DTSTART:20271210T190000
 DURATION:PT60M
 SUMMARY:Documento de estratégia técnica de 12 meses (versão final)
 CATEGORIES:Trilha temática
-DESCRIPTION:StaffEng: https://staffeng.com/
-URL:https://staffeng.com/
+DESCRIPTION:Guias do StaffEng: https://staffeng.com/guides/
+URL:https://staffeng.com/guides/
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-10-rev-1@roadmap2027
@@ -6325,8 +6383,9 @@ DTSTART:20271214T194500
 DURATION:PT75M
 SUMMARY:Mock final de system design (90 min) com alguém sênior
 CATEGORIES:Arquitetura
-DESCRIPTION:interviewing.io (mocks): https://interviewing.io/
-URL:https://interviewing.io/
+DESCRIPTION:System Design Primer: https://github.com/donnemartin/system-des
+ ign-primer
+URL:https://github.com/donnemartin/system-design-primer
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-12-15-algo-0@roadmap2027
