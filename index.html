@@ -9,7 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Sofia+Sans+Condensed:wght@800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#120d0b);--ink:light-dark(#111,#f3eee9);--mut:light-dark(#5f5f5f,#a8a09a);--line:light-dark(#e4e4e4,#2c2420);--soft:light-dark(#f5f5f4,#1c1512);--acc:#ff4a1c;
---algo:#ff4a1c;--cert:light-dark(#1f56ff,#6f8fff);--arch:light-dark(#00806f,#2fc1a9);--cap:light-dark(#6d34f0,#a585ff);--top:light-dark(#b37d00,#e8b53a);--rev:light-dark(#7c7c7c,#8f8781);--marco:light-dark(#111,#f3eee9)}
+--algo:#ff4a1c;--cert:light-dark(#1f56ff,#6f8fff);--arch:light-dark(#00806f,#2fc1a9);--cap:light-dark(#6d34f0,#a585ff);--top:light-dark(#b37d00,#e8b53a);--rev:light-dark(#7c7c7c,#8f8781);--marco:light-dark(#111,#f3eee9);--rust:light-dark(#b8325e,#f07aa0)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
@@ -120,7 +120,7 @@ aside h2{font-size:30px}
 <section class="prog"><div class="wrap">
 <h2>Progresso por trilha</h2>
 <div class="rows" id="rows"></div>
-<p class="foot">O progresso fica salvo só neste navegador. Para ter tudo no seu calendário, importe o arquivo .ics enviado na conversa (o de CKA ou o de Security, conforme a sua escolha do Q4). Os horários começam às 19h. As provas aparecem às 10h só como exemplo: ajuste para o horário que você agendar.</p>
+<p class="foot">O progresso fica salvo só neste navegador. Para ter tudo no seu calendário, importe um arquivo .ics: <a href="Roadmap-2027-CKA.ics" download>CKA</a> ou <a href="Roadmap-2027-Security.ics" download>Security</a>, conforme a sua escolha do Q4. Se já importou antes, importe só as <a href="Roadmap-2027-Rust.ics" download>sessões de Rust</a>. Os horários começam às 19h. As provas aparecem às 10h só como exemplo: ajuste para o horário que você agendar.</p>
 </div></section>
 
 <script>
@@ -204,7 +204,17 @@ sfn:['AWS Step Functions','https://docs.aws.amazon.com/step-functions/'],
 rds:['Amazon RDS','https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html'],
 ecs:['Amazon ECS','https://docs.aws.amazon.com/AmazonECS/latest/developerguide/Welcome.html'],
 cf:['Amazon CloudFront','https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html'],
-org:['AWS Organizations','https://docs.aws.amazon.com/organizations/latest/userguide/orgs_introduction.html']
+org:['AWS Organizations','https://docs.aws.amazon.com/organizations/latest/userguide/orgs_introduction.html'],
+rb:['The Rust Book','https://doc.rust-lang.org/book/'],
+rl:['Rustlings','https://rustlings.rust-lang.org/'],
+rbe:['Rust by Example','https://doc.rust-lang.org/rust-by-example/'],
+rstd:['Docs da std','https://doc.rust-lang.org/std/'],
+rup:['rustup','https://rustup.rs/'],
+tml:['Too Many Linked Lists','https://rust-unofficial.github.io/too-many-lists/'],
+exr:['Exercism Rust','https://exercism.org/tracks/rust'],
+clippy:['Clippy','https://doc.rust-lang.org/clippy/'],
+tokio:['Tutorial Tokio','https://tokio.rs/tokio/tutorial'],
+clap:['clap (CLI)','https://docs.rs/clap/latest/clap/']
 };
 const lk=s=>s?s.split(',').map(k=>{const v=L[k.trim()];return v?{t:v[0],u:v[1]}:null}).filter(Boolean):[];
 const it=s=>{const [t,k]=s.split('|');return {t,links:lk(k)}};
@@ -260,9 +270,26 @@ const TOP=[
 ['Observabilidade: conceitos de OpenTelemetry|otel','Livro SRE: SLOs e error budgets|sre','Livro SRE: postmortems sem culpa|sre','ECS vs EKS vs Lambda: quando usar cada um|ecs,k8s','GitOps com Argo CD|argo','Deploy progressivo e feature flags|ff','Leitura: An Elegant Puzzle (organizações)|ep','Leitura: An Elegant Puzzle (ferramentas)|ep','Leitura: An Elegant Puzzle (abordagens)|ep','Leitura: An Elegant Puzzle (cultura e carreiras)|ep','Documento de estratégia técnica: rascunho|staffeng','Escrever o post técnico do trimestre|','Checkpoint Q3: autoavaliação e ajuste do Q4|'],
 ['OWASP Top 10 e API Security Top 10|owasp,owaspapi','OAuth 2.0, OIDC e JWT: erros comuns|oauth','OWASP Top 10 para LLMs|owasplm','RAG: embeddings, chunking e reranking|kb,bedrock','Evals e observabilidade de LLMs|evals','SOC 2, ISO 27001 e LGPD: impacto na arquitetura|iso,lgpd',"Leitura: The Manager's Path (Tech Lead e gestão de gestores)|mp","Leitura: The Manager's Path (Head/VP e CTO)|mp",'Documento de estratégia técnica de 12 meses (versão final)|staffeng','Checkpoint Q4 e plano de 2028|']
 ];
+const RUST1=['Setup: rustup, cargo e rust-analyzer; Rust Book cap. 1–2|rup,rb','Rust Book cap. 3: variáveis, tipos, funções e controle de fluxo + Rustlings|rb,rl',
+'Rust Book cap. 4: ownership e borrowing (parte 1)|rb','Rust Book cap. 4: referências e slices (parte 2) + Rustlings move_semantics|rb,rl',
+'Rust Book cap. 5: structs e métodos|rb','Rust Book cap. 6: enums, Option e match|rb',
+'Rust Book cap. 8: Vec, String e HashMap (entry API)|rb,rstd','Rust Book cap. 9: Result, ? e panic + Rustlings collections|rb,rl',
+'Rust Book cap. 13: closures e iteradores (map, filter, fold, zip, windows)|rb','Rust para LeetCode: usize vs i32, overflow, chars vs bytes, sort e binary_search|rstd',
+'Rust Book cap. 10: generics e traits|rb','Rust Book cap. 10: lifetimes|rb',
+'Rust Book cap. 7 e 11: módulos, crates e testes|rb','Rust Book cap. 12: projeto minigrep|rb',
+'Rust Book cap. 15: Box + Too Many Lists cap. 1–2|rb,tml','Option<Box<ListNode>> no LeetCode: take(), as_ref() e as_mut()|tml,rstd',
+'Rust Book cap. 15: Rc e RefCell|rb','Too Many Lists cap. 3–4: listas persistentes e Rc|tml',
+'Option<Rc<RefCell<TreeNode>>> no LeetCode: travessias recursivas e com pilha|rstd','BinaryHeap, Reverse e VecDeque|rstd',
+'Rust Book cap. 16: concorrência sem medo|rb','Rust Book cap. 18: trait objects (dyn) e OOP|rb',
+'Rust Book cap. 19: patterns e matching|rb','Rust Book cap. 20: recursos avançados (visão geral)|rb',
+'Rust Book cap. 21: servidor web multithread (parte 1)|rb','Rust Book cap. 21: servidor web multithread (parte 2)|rb'];
+const RUST2=[
+['Árvores em Rust: clone() de Rc vs borrow() e evitar double borrow|rstd','Tries: filhos em [Option<Box<Node>>; 26] ou HashMap|rstd','BinaryHeap com Ord customizado para structs|rstd','Backtracking: &mut Vec como estado, push/pop sem clones|rbe','Grafos: lista de adjacência Vec<Vec<usize>> e BFS com VecDeque|rstd','Grids: direções e checked_add_signed para índices|rstd','Union-Find (DSU) como struct em Rust|rbe','Clippy e rustfmt: rodar nas suas soluções e aprender com os lints|clippy','Exercism Rust: 2 exercícios|exr','Exercism Rust: 2 exercícios com mentoria|exr','Ler soluções Rust idiomáticas de outras pessoas e comparar com as suas|nc','Refatorar 3 soluções antigas para um estilo mais idiomático|clippy'],
+['DP em Rust: vec![0; n + 1], tabelas 2D e memo com HashMap|rstd','DP 2D: rolling arrays e std::mem::swap|rstd','Ordenação: sort_by, sort_unstable_by_key e Ordering (intervals)|rstd','Bits e overflow: wrapping_*, checked_* e count_ones|rstd','Iteradores avançados: impl Iterator, peekable, scan e chunks|rbe','Desempenho: with_capacity, evitar clones e cargo bench|rb','Erros em projetos reais: anyhow e thiserror|rbe','Async Rust: Rust Book cap. 17 + tutorial do Tokio|rb,tokio','Mini-projeto: CLI em Rust com clap (parte 1)|clap','Mini-projeto: CLI (parte 2) com testes|clap,rb','Mini-projeto: publicar no GitHub com CI (cargo test e clippy)|gha,clippy','Exercism Rust: 2 exercícios|exr','Retrospectiva Rust: o que ficou difícil e próximos passos|']
+];
 const Q4ALG=['Revisão espaçada: 2 problemas da planilha','Refazer 2 problemas com pior nota','Simulado cronometrado: 2 mediums em 45 min'];
 
-const TRACKS={algo:'Algoritmos',cert:'Certificação',arch:'Arquitetura',cap:'Capstone',top:'Trilha temática',rev:'Revisão',marco:'Marcos e provas'};
+const TRACKS={algo:'Algoritmos',rust:'Rust',cert:'Certificação',arch:'Arquitetura',cap:'Capstone',top:'Trilha temática',rev:'Revisão',marco:'Marcos e provas'};
 const pad=n=>String(n).padStart(2,'0');
 const fmt=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
 const addD=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);
@@ -288,7 +315,7 @@ function gen(q4){
    if(EX[ds]){const e=EX[ds];ev.push({id:ds+'-exam',date:ds,min:10*60,dur:180,track:'marco',title:e[0],links:lk(e[1]),note:'Horário de exemplo: agende o seu (Pearson VUE, PSI ou online). Nada mais programado neste dia.'});continue}
    if(d<4){
     if(qi<3){
-     if(pi<PROBS.length){const p=PROBS[pi++];s.push(['algo','NeetCode '+pi+'/150 · '+p.cat+': '+p.name,45,[p.link,{t:L.nc[0],u:L.nc[1]}],'25 min sozinho, sem IA. Anote padrão, complexidade e nota (1–3).'])}
+     if(pi<PROBS.length){const p=PROBS[pi++];s.push(['algo','NeetCode '+pi+'/150 · '+p.cat+': '+p.name,45,[p.link,{t:L.nc[0],u:L.nc[1]}],'Resolva em Rust. 25 min sozinho, sem IA; depois, use IA para entender erros do compilador. Anote padrão, complexidade e nota (1–3).'])}
      else s.push(['algo','Revisão espaçada: refazer 2 problemas com nota 2–3',45,lk('nc')]);
     } else s.push(['algo',d<3?Q4ALG[d]:(w%2?'Virtual contest no LeetCode (2 primeiros problemas)':'Simulado: 1 hard em 45 min'),45,lk(d==3&&w%2?'lcc':'nc')]);
    }
@@ -311,6 +338,8 @@ function gen(q4){
     s.push(['rev','Revisão semanal: planilha do NeetCode, revisão espaçada e plano da próxima semana',30,lk('nc')]);
     const dt=addD(mon,d);if(dt.getMonth()>=4&&dt.getDate()<=7)s.push(['marco','Mock mensal de system design com um colega (45 min + feedback)',60,lk('iio,bbg')]);
    }
+   const rx=qi==0?(d==1?RUST1[2*i]:d==4?RUST1[2*i+1]:null):qi<3&&d==4?RUST2[qi-1][i]:null;
+   if(rx){const x=it(rx);s.push(['rust','[Rust] '+x.t,30,x.links])}
    push(ds,s);
   }
  }
